@@ -105,14 +105,12 @@ class NetworkScanner {
         if ('bluetooth' in navigator) {
             try {
                 // Note: Web Bluetooth requires user gesture and HTTPS
-                console.log('Web Bluetooth API available');
                 // In production, you'd use:
                 // const device = await navigator.bluetooth.requestDevice({
                 //     acceptAllDevices: true,
                 //     optionalServices: ['battery_service']
                 // });
             } catch (e) {
-                console.log('Bluetooth scan not available in this context');
             }
         }
 
